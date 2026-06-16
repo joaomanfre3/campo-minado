@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-jetbrains), ui-monospace, monospace;
+
+  /* Cinza-azulado moderno com acento âmbar */
+  --color-bg: #eef1f5;
+  --color-panel: #ffffff;
+  --color-fechada: #c4ccd6;
+  --color-fechada-hi: #d3dae2;
+  --color-aberta: #e9edf2;
+  --color-edge: #b3bcc7;
+  --color-ink: #2b333d;
+  --color-soft: #6b7686;
+  --color-accent: #f59e0b;
+  --color-mina: #ef4444;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  overscroll-behavior: none;
+}
+
+::selection {
+  background: rgba(245, 158, 11, 0.25);
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Impede o menu de contexto do navegador ao marcar bandeira no desktop. */
+.sem-menu {
+  -webkit-touch-callout: none;
+}
